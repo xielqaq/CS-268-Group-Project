@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.resource-box {
+    border: 1px solid #888;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.resource-box summary {
+    padding: 16px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.resource-links {
+    margin: 16px;
+    padding: 16px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+}
+
+.resource-links h3 {
+    margin-top: 0;
+}
+
+.resource-links p:last-child {
+    margin-bottom: 0;
+}
