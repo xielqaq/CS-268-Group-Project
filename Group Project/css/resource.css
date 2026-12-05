@@ -1,11 +1,8 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 30px;
-}
-
-main {
+.resources-page {
+    width: 100%;
     max-width: 1100px;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .resource-box {
