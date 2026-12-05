@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Join SACM</title>
+
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
@@ -16,7 +17,7 @@
             <div class="logo">
                 <a href="index.html">
                     <img src="../images/logo.png"
-                         alt="ACM UW-Eau Claire logo">
+                         alt="SACM UW-Eau Claire logo">
                 </a>
             </div>
 
@@ -29,20 +30,22 @@
                 <li><a href="resources.html">Resources</a></li>
 
                 <li class="dropdown">
+
                     <a href="#">More</a>
 
                     <ul class="dropdownmenu">
                         <li><a href="board.html">Board Members</a></li>
-                        <li><a href="join.html">Join SACM</a></li>
+                        <li><a href="join.html" aria-current="page">Join SACM</a></li>
                         <li><a href="contact.html">Contact</a></li>
                         <li><a href="login.html">Login</a></li>
                     </ul>
+
                 </li>
+
             </ul>
 
         </nav>
     </header>
-
 
     <main>
 
@@ -58,27 +61,31 @@
             <form action="#" method="post">
 
                 <label for="fullname">Full Name:</label>
+
                 <input type="text"
                        id="fullname"
                        name="fullname"
                        required>
 
                 <label for="email">UWEC Email:</label>
+
                 <input type="email"
-                    id="email"
-                    name="email"
-                    placeholder="username@uwec.edu"
-                    pattern=".+@uwec\.edu"
-                    title="Please enter a valid UWEC email address ending in @uwec.edu"
-                    required>
+                       id="email"
+                       name="email"
+                       placeholder="username@uwec.edu"
+                       pattern=".+@uwec\.edu"
+                       title="Please enter a valid UWEC email address ending in @uwec.edu"
+                       required>
 
                 <label for="major">Major:</label>
+
                 <input type="text"
                        id="major"
                        name="major"
                        required>
 
                 <label for="year">Year:</label>
+
                 <select id="year" name="year">
                     <option value="freshman">Freshman</option>
                     <option value="sophomore">Sophomore</option>
@@ -94,16 +101,19 @@
                 <textarea id="interests"
                           name="interests"
                           rows="5"></textarea>
-                          <div class="student-confirm">
-                                <input type="checkbox"
-                                    id="student"
-                                    name="student"
-                                    required>
 
-                                <label for="student">
-                                    I confirm that I am a current UW-Eau Claire student.
-                                </label>
-                        </div>
+                <div class="student-confirm">
+
+                    <input type="checkbox"
+                           id="student"
+                           name="student"
+                           required>
+
+                    <label for="student">
+                        I confirm that I am a current UW-Eau Claire student.
+                    </label>
+
+                </div>
 
                 <button type="submit">Submit Application</button>
 
@@ -115,109 +125,118 @@
 
     </main>
 
-
     <footer>
 
         <div class="footercontainer">
 
             <div class="footersection">
+
                 <h2>SACM</h2>
                 <p>UW-Eau Claire Student Organization</p>
+
             </div>
 
             <div class="footersection">
+
                 <h3>Quick Links</h3>
+
                 <p><a href="about.html">About SACM</a></p>
                 <p><a href="events.html">Events</a></p>
                 <p><a href="contact.html">Contact</a></p>
+
             </div>
 
             <div class="footersection">
+
                 <h3>Connect With Us</h3>
+
                 <p>Social Media</p>
-                <p>Club Contact Information</p>
+                <p><a href="contact.html">Club Contact Information</a></p>
+
             </div>
 
         </div>
 
         <div class="footerbottom">
+
             <p>&copy; 2026 UW-Eau Claire SACM Club</p>
+
         </div>
 
     </footer>
 
+    <script>
 
-<script>
-    const form = document.querySelector("form");
-    const message = document.getElementById("form-message");
+        const form = document.querySelector("form");
+        const message = document.getElementById("form-message");
 
+        form.addEventListener("input", function() {
+            message.textContent = "";
+        });
 
-    form.addEventListener("input", function() {
-        message.textContent = "";
-    });
+        form.addEventListener("invalid", function() {
+            message.textContent = "";
+        }, true);
 
-    form.addEventListener("invalid", function() {
-        message.textContent = "";
-    }, true);
+        form.addEventListener("submit", function(event) {
 
+            event.preventDefault();
 
-    form.addEventListener("submit", function(event) {
-        event.preventDefault();
+            const fullname = document.getElementById("fullname");
+            const email = document.getElementById("email");
+            const major = document.getElementById("major");
+            const year = document.getElementById("year");
+            const student = document.getElementById("student");
 
-        const fullname = document.getElementById("fullname");
-        const email = document.getElementById("email");
-        const major = document.getElementById("major");
-        const year = document.getElementById("year");
-        const student = document.getElementById("student");
+            const nameValue = fullname.value.trim();
+            const emailValue = email.value.trim();
+            const majorValue = major.value.trim();
 
-        const nameValue = fullname.value.trim();
-        const emailValue = email.value.trim();
-        const majorValue = major.value.trim();
+            message.style.color = "red";
 
-        message.style.color = "red";
+            if (nameValue === "") {
+                message.textContent = "Please enter your full name.";
+                fullname.focus();
+                return;
+            }
 
-        if (nameValue === "") {
-            message.textContent = "Please enter your full name.";
-            fullname.focus();
-            return;
-        }
+            const emailPattern = /^[^\s@]+@uwec\.edu$/i;
 
-        const emailPattern = /^[^\s@]+@uwec\.edu$/i;
+            if (!emailPattern.test(emailValue)) {
+                message.textContent = "Please enter a valid UWEC email address.";
+                email.focus();
+                return;
+            }
 
-        if (!emailPattern.test(emailValue)) {
-            message.textContent = "Please enter a valid UWEC email address.";
-            email.focus();
-            return;
-        }
+            if (majorValue === "") {
+                message.textContent = "Please enter your major.";
+                major.focus();
+                return;
+            }
 
-        if (majorValue === "") {
-            message.textContent = "Please enter your major.";
-            major.focus();
-            return;
-        }
+            if (year.value === "") {
+                message.textContent = "Please select your year.";
+                year.focus();
+                return;
+            }
 
-        if (year.value === "") {
-            message.textContent = "Please select your year.";
-            year.focus();
-            return;
-        }
+            if (!student.checked) {
+                message.textContent = "Please confirm that you are a UWEC student.";
+                student.focus();
+                return;
+            }
 
-        if (!student.checked) {
-            message.textContent = "Please confirm that you are a UWEC student.";
-            student.focus();
-            return;
-        }
+            message.style.color = "green";
 
-        message.style.color = "green";
-        message.textContent =
-            "Form validated successfully! This is a frontend demo. " +
-            "Your application has not been sent to the club.";
+            message.textContent =
+                "Form validated successfully! This is a frontend demo. " +
+                "Your application has not been sent to the club.";
 
-        form.reset();
-    });
-</script>
+            form.reset();
 
+        });
+
+    </script>
 
 </body>
-
 </html>
