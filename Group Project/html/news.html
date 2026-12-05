@@ -1,159 +1,416 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>News - SACM</title>
-        <link rel="stylesheet" href="../css/style.css">
-    </head>
-    <body>
-        <header>
+<html lang="en">
 
-            <nav class="navbar">
-    
-                <div class="logo">
-    
-                    <a href="index.html">
-    
-                <img src="../images/logo.png"
-                    alt="ACM UW-Eau Claire logo">
-    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SACM News</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/news.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img src="../img/logo.png"
+                         alt="SACM UW-Eau Claire logo">
+                </a>
+            </div>
+
+            <ul class="navlinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="news.html" aria-current="page">News</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resourses.html">Resources</a></li>
+
+                <li class="dropdown">
+                    <a href="#">More</a>
+
+                    <ul class="dropdownmenu">
+                        <li><a href="board.html">Board Members</a></li>
+                        <li><a href="join.html">Join SACM</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="login.html">Login</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main class="news-page">
+
+        <section class="news-hero">
+
+            <h1>SACM News &amp; Updates</h1>
+
+            <p>
+                Stay informed about SACM, computer science research,
+                programming, software development, and the latest
+                advances in computing technology.
+            </p>
+
+        </section>
+
+        <section class="news-section">
+
+            <h2>Latest News</h2>
+
+            <p class="news-intro">
+                Explore recent computing news from UW-Eau Claire
+                and the global computer science community.
+            </p>
+
+            <div class="news-grid">
+
+                <article class="news-card">
+
+                    <div class="news-card-header">
+
+                        <span class="news-category">
+                            Cybersecurity
+                        </span>
+
+                        <time datetime="2026-12-03">
+                            December 3, 2026
+                        </time>
+
+                    </div>
+
+                    <h3>
+                        Mozilla Accelerates Post-Quantum Cryptography Transition
+                    </h3>
+
+                    <p class="news-description">
+                        Mozilla has announced plans to accelerate
+                        its transition to post-quantum cryptography
+                        in Firefox.
+                    </p>
+
+                    <p class="news-description">
+                        These efforts aim to strengthen web security
+                        and protect internet communications against
+                        future threats from quantum computing.
+                    </p>
+
+                    <p class="news-source">
+                        Source: Mozilla Blog
+                    </p>
+
+                    <a href="https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+                       class="news-button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Read More &rarr;
                     </a>
-    
-                </div>
-    
-    
-                <ul class="navlinks">
-    
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-    
-                    <li>
-                        <a href="about.html">About</a>
-                    </li>
-    
-                    <li>
-                        <a href="events.html">Events</a>
-                    </li>
-    
-                    <li>
-                        <a href="news.html">News</a>
-                    </li>
-    
-                    <li>
-                        <a href="projects.html">Projects</a>
-                    </li>
-    
-                    <li>
-                        <a href="resources.html">Resources</a>
-                    </li>
-    
-                    <li class="dropdown">
-    
-                        <a href="#">More</a>
-    
-                        <ul class="dropdownmenu">
-    
-                            <li>
-                                <a href="board.html">
-                                    Board Members
-                                </a>
-                            </li>
-    
-                            <li>
-                                <a href="join.html">
-                                    Join SACM
-                                </a>
-                            </li>
-    
-                            <li>
-                                <a href="contact.html">
-                                    Contact
-                                </a>
-                            </li>
-    
-                            <li>
-                                <a href="login.html">
-                                    Login
-                                </a>
-                            </li>
-    
-                        </ul>
-    
-                    </li>
-    
-                </ul>
-    
-            </nav>
-    
-        </header>
-        <main>
-            This is the news page
-        </main>
-        <footer>
 
-            <div class="footercontainer">
-    
-                <div class="footersection">
-    
-                    <h2>SACM</h2>
-    
-                    <p>
-                        UW-Eau Claire Student Organization
+                </article>
+
+                <article class="news-card">
+
+                    <div class="news-card-header">
+
+                        <span class="news-category">
+                            AI Research
+                        </span>
+
+                        <time datetime="2026-11-30">
+                            November 30, 2026
+                        </time>
+
+                    </div>
+
+                    <h3>
+                        UWEC Computer Science Research and AI
+                    </h3>
+
+                    <p class="news-description">
+                        UW-Eau Claire computer science graduate
+                        Paige Keller was the lead author of a research
+                        paper exploring machine learning methods
+                        for pancreatic cancer data analysis.
                     </p>
-    
-                </div>
-    
-    
-                <div class="footersection">
-    
-                    <h3>Quick Links</h3>
-    
-                    <p>
-                        <a href="about.html">
-                            About SACM
-                        </a>
+
+                    <p class="news-description">
+                        The research team evaluated seven AI models
+                        to investigate how different data balancing
+                        methods affect biological discoveries.
                     </p>
-    
-                    <p>
-                        <a href="events.html">
-                            Events
-                        </a>
+
+                    <p class="news-source">
+                        Source: UW-Eau Claire
                     </p>
-    
-                    <p>
-                        <a href="contact.html">
-                            Contact
-                        </a>
+
+                    <a href="https://www.uwec.edu/stories/undergraduate-research-still-paying-uw-eau-claire-alumni"
+                       class="news-button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Read More &rarr;
+                    </a>
+
+                </article>
+
+                <article class="news-card">
+
+                    <div class="news-card-header">
+
+                        <span class="news-category">
+                            Web Development
+                        </span>
+
+                        <time datetime="2026-11-30">
+                            November 30, 2026
+                        </time>
+
+                    </div>
+
+                    <h3>Node.js 24.23.0 Released</h3>
+
+                    <p class="news-description">
+                        Node.js has released version 24.23.0
+                        as part of its long-term support release line.
                     </p>
-    
-                </div>
-    
-    
-                <div class="footersection">
-    
-                    <h3>Connect With Us</h3>
-    
-                    <p>
-                        Social Media
+
+                    <p class="news-description">
+                        The update introduces improvements to HTTP
+                        header validation, buffer operations,
+                        and performance monitoring tools for
+                        JavaScript developers.
                     </p>
-    
-                    <p>
-                        Club Contact Information
+
+                    <p class="news-source">
+                        Source: Node.js
                     </p>
-    
-                </div>
-    
+
+                    <a href="https://nodejs.org/en/blog/release/v24.23.0"
+                       class="news-button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Read More &rarr;
+                    </a>
+
+                </article>
+
+                <article class="news-card">
+
+                    <div class="news-card-header">
+
+                        <span class="news-category">
+                            Club News
+                        </span>
+
+                        <time datetime="2026-11-25">
+                            November 25, 2026
+                        </time>
+
+                    </div>
+
+                    <h3>
+                        SACM Member Spotlight: Gabriel Tapia Martinez
+                    </h3>
+
+                    <p class="news-description">
+                        Gabriel Tapia Martinez, a former SACM vice
+                        president, shares his experiences in computer
+                        science, student leadership, and research.
+                    </p>
+
+                    <p class="news-description">
+                        Through SACM, he explored different computing
+                        technologies and connected with other
+                        computer science students outside the classroom.
+                    </p>
+
+                    <p class="news-source">
+                        Source: UW-Eau Claire
+                    </p>
+
+                    <a href="https://www.uwec.edu/stories/gabriel-tapia-martinez-methodology-fresh-start"
+                       class="news-button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Read More &rarr;
+                    </a>
+
+                </article>
+
+                <article class="news-card">
+
+                    <div class="news-card-header">
+
+                        <span class="news-category">
+                            High-Performance Computing
+                        </span>
+
+                        <time datetime="2026-10-14">
+                            October 14, 2026
+                        </time>
+
+                    </div>
+
+                    <h3>
+                        Rust Programming Language Added to UWEC's HPC Cluster
+                    </h3>
+
+                    <p class="news-description">
+                        The Blugold Center for High Performance
+                        Computing has installed Rust 1.99.0
+                        on its BOSE computing cluster.
+                    </p>
+
+                    <p class="news-description">
+                        Rust is a programming language designed
+                        for performance and memory safety. Its
+                        availability provides new opportunities
+                        for software development and computational research.
+                    </p>
+
+                    <p class="news-source">
+                        Source: Blugold Center for HPC
+                    </p>
+
+                    <a href="https://docs.hpc.uwec.edu/introduction/release-notes/#october-14th-2026"
+                       class="news-button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Read More &rarr;
+                    </a>
+
+                </article>
+
+                <article class="news-card">
+
+                    <div class="news-card-header">
+
+                        <span class="news-category">
+                            Programming
+                        </span>
+
+                        <time datetime="2026-10-09">
+                            October 9, 2026
+                        </time>
+
+                    </div>
+
+                    <h3>Python 3.15 Officially Released</h3>
+
+                    <p class="news-description">
+                        The Python development team has officially
+                        released Python 3.15.0, introducing new
+                        features and performance improvements
+                        to the programming language.
+                    </p>
+
+                    <p class="news-description">
+                        The release continues the development of
+                        Python as a popular language for software
+                        development, data science, automation,
+                        and artificial intelligence.
+                    </p>
+
+                    <p class="news-source">
+                        Source: Python Insider
+                    </p>
+
+                    <a href="https://blog.python.org/2026/10/python-3150-final-is-here/"
+                       class="news-button"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Read More &rarr;
+                    </a>
+
+                </article>
+
             </div>
-    
-    
-            <div class="footerbottom">
-    
-                <p>
-                    &copy; 2026 UW-Eau Claire SACM Club
-                </p>
-    
+
+        </section>
+
+        <section class="news-bottom">
+
+            <h2>Explore More News</h2>
+
+            <p>
+                Stay connected with SACM and explore more news
+                about computer science, programming, research,
+                and emerging technologies.
+            </p>
+
+            <div class="news-links">
+
+                <a href="https://blugoldconnect.uwec.edu/feeds?type=club&amp;type_id=35487&amp;tab=about"
+                   class="news-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    SACM Club Updates &rarr;
+                </a>
+
+                <a href="https://www.uwec.edu/about/news"
+                   class="news-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    UW-Eau Claire News &rarr;
+                </a>
+
+                <a href="https://technews.acm.org/"
+                   class="news-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ACM TechNews &rarr;
+                </a>
+
             </div>
-    
-        </footer>
-    </body>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footercontainer">
+
+            <div class="footersection">
+
+                <h2>SACM</h2>
+
+                <p>UW-Eau Claire Student Organization</p>
+
+            </div>
+
+            <div class="footersection">
+
+                <h3>Quick Links</h3>
+
+                <p><a href="about.html">About SACM</a></p>
+                <p><a href="events.html">Events</a></p>
+                <p><a href="contact.html">Contact</a></p>
+
+            </div>
+
+            <div class="footersection">
+
+                <h3>Connect With Us</h3>
+
+                <p>Social Media</p>
+                <p>Club Contact Information</p>
+
+            </div>
+
+        </div>
+
+        <div class="footerbottom">
+
+            <p>&copy; 2026 UW-Eau Claire SACM Club</p>
+
+        </div>
+
+    </footer>
+
+</body>
 </html>
